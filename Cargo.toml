@@ -16,7 +16,7 @@ publish = true
 crate-type = ["cdylib"]
 
 [dependencies]
-anyhow = "= 1.0.104"
+anyhow = "= 1.0.105"
 config = { version = "= 0.15.27", default-features = false, features = [
     "toml",
 ] }
