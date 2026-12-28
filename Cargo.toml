@@ -20,7 +20,7 @@ anyhow = "= 1.0.105"
 config = { version = "= 0.15.27", default-features = false, features = [
     "toml",
 ] }
-discord-rich-presence = "= 1.1.0"
+discord-rich-presence = "= 1.2.0"
 euroscope = { version = "= 0.0.4" }
 glob = "= 0.3.4"
 jiff = { version = "= 1.1.1", default-features = false, features = ["std"] }
